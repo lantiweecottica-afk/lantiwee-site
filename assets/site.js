@@ -26,7 +26,7 @@ const T = { nl:{}, en:{
   n3:"Activity", a3h:"Fishing", a3p:"Fish the way residents have for generations, from the bank or the boat, with people who know this river inside out.", alt3:"A resident in a dugout canoe on the Cottica at sunset",
   n4:"Activity", a4h:"Making cassava bread", a4p:"From root to bread: grate, press and bake cassava the traditional way, a skill passed on from parent to child in the village.", altCas:"Cassava bread baking on an iron plate over the fire",
   n5:"Activity", a5h:"Basket weaving class", a5p:"Learn from a resident how a basket is woven, from the first strip to the finish. You take your own piece home.", alt5:"Woven baskets from the village",
-  n6:"Activity", a6h:"Cooking and eating together", a6p:"Cook a meal with your hosts using produce from the village, then sit down and eat together.", alt6:"The covered outdoor space where people cook and eat together",
+  n6:"Activity", a6h:"Cooking and eating together", a6p:"Cook a meal with your hosts using produce from the village, then sit down and eat together.", alt6:"A resident and a guest preparing food together in the kitchen",
   flowH:"An example day",
   d1h:"Morning", d1p:"Pick-up in Paramaribo and drive to Wanhatti",
   d2h:"Arrival", d2p:"Boat trip to Lantiwee and welcome by residents",
