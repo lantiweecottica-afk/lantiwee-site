@@ -363,3 +363,4 @@ ul.srclist{list-style:disc}
 .docside .toc ol li:last-child:has(a[href="#bronnen"]){display:none}
 @media (max-width:900px){.docside{display:none}}
 .srcsec .srclist{list-style:none;padding-left:0}
+.capph img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;display:block}
