@@ -354,3 +354,12 @@ ul.srclist{list-style:disc}
   .capgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .docside:empty{display:none}
 }
+/* rustiger kennispagina's */
+.docsec h2{display:block;margin:0}
+.docsec{border-bottom:0;padding:26px 0 4px}
+.srcsec{margin-top:28px;padding-top:22px;border-top:1px solid var(--line)}
+.srcsec h2{font-size:.95rem!important;letter-spacing:.06em;color:var(--muted)}
+.srcsec .srclist{font-size:.8rem;color:var(--muted);gap:6px}
+.docside .toc ol li:last-child:has(a[href="#bronnen"]){display:none}
+@media (max-width:900px){.docside{display:none}}
+.srcsec .srclist{list-style:none;padding-left:0}
