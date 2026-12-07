@@ -14,7 +14,7 @@
 <meta property="og:url" content="https://lantiwee.com/bezoeken/">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Montserrat:wght@600;700&family=Open+Sans:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css?v=21">
+<link rel="stylesheet" href="/assets/style.css?v=23">
 </head>
 <body>
 <header class="nav"><div class="wrap">
@@ -45,7 +45,7 @@
     <span class="kicker" data-i18n="k1">De dagtour</span>
     <h2 data-i18n="tourH">Wat u straks kunt doen</h2>
     <p class="intro" style="font-weight:600;color:var(--forest)" data-i18n="tourUnique">Een dagtour die van begin tot eind door de bewoners zelf wordt geleid.</p>
-    <p class="intro" data-i18n="tourP">Dit zijn de activiteiten die de bewoners aanbieden. Elke tour is net even anders: het programma stemmen we vooraf met de bewoners af, zodat u een dag krijgt die echt door het dorp wordt gedragen.</p>
+    <p class="intro" data-i18n="tourP">Dit zijn de activiteiten die de bewoners aanbieden. Elke tour is net even anders: het programma wordt vooraf met de bewoners afgestemd, zodat u een dag krijgt die echt door het dorp wordt gedragen.</p>
 
     <div class="acts">
       <article class="act">
@@ -115,7 +115,7 @@
       <div><dt data-i18n="f4k">Gidsen</dt><dd data-i18n="f4v">Bewoners van Lantiwee<small>In het Nederlands en Aukaans</small></dd></div>
       <div><dt data-i18n="f5k">Groepsgrootte</dt><dd data-i18n="f5v">Kleine groepen<small>Het dorp bepaalt het maximum</small></dd></div>
       <div><dt data-i18n="f6k">Prijs</dt><dd data-i18n="f6v">Op aanvraag<small>Inclusief vervoer, boottocht, lunch en alle activiteiten</small></dd></div>
-      <div><dt data-i18n="f7k">Beste periode</dt><dd data-i18n="f7v">Droge tijd<small>Bij slecht weer zoeken we samen een andere datum</small></dd></div>
+      <div><dt data-i18n="f7k">Beste periode</dt><dd data-i18n="f7v">Droge tijd<small>Bij slecht weer wordt samen een andere datum gezocht</small></dd></div>
       <div><dt data-i18n="f8k">Meenemen</dt><dd data-i18n="f8v">Voldoende water<small>Zonnebrand, schoenen die vies mogen worden, contant geld</small></dd></div>
     </dl>
     <div class="incl">
@@ -139,7 +139,7 @@
       </div>
       <div class="inclcard">
         <h3 data-i18n="payH">Betalen en slecht weer</h3>
-        <p data-i18n="payP">U betaalt niet vooraf. Gooit slecht weer of hoog water roet in het eten, dan zoeken we samen een andere datum. Komt er geen geschikte datum, dan krijgt u uw geld terug.</p>
+        <p data-i18n="payP">U betaalt niet vooraf. Gooit slecht weer of hoog water roet in het eten, dan wordt samen een andere datum gezocht. Komt er geen geschikte datum, dan krijgt u uw geld terug.</p>
       </div>
     </div>
     <div class="cta-row"><a class="btn dark" href="/bezoeken/#boeken" data-i18n="m5">Toon interesse</a></div>
@@ -152,7 +152,7 @@
     <div class="side">
       <span class="eyebrow" data-i18n="k7">Binnenkort te boeken</span>
       <h2 data-i18n="bookH">Interesse in de dagtour?</h2>
-      <p data-i18n="book1">De dagtour start binnenkort. Laat uw gegevens achter, dan laten we het u als eerste weten zodra u kunt boeken. Geef gerust al aan wanneer u ongeveer wilt komen en met hoeveel personen. Heeft iemand een allergie of dieetwens? Vermeld het in het berichtveld.</p>
+      <p data-i18n="book1">De dagtour start binnenkort. Laat uw gegevens achter, dan hoort u als eerste wanneer u kunt boeken. Geef gerust al aan wanneer u ongeveer wilt komen en met hoeveel personen. Heeft iemand een allergie of dieetwens? Vermeld het in het berichtveld.</p>
       <ul>
         <li data-i18n="bk1">Boottocht en dorpstour met bewoners</li>
         <li data-i18n="bk2">Vervoer vanuit Paramaribo geregeld</li>
@@ -168,7 +168,7 @@
       <div class="f"><label for="date" data-i18n="lDate">Wanneer ongeveer? (optioneel)</label><input id="date" name="preferred_date" type="date"></div>
       <div class="f"><label for="people" data-i18n="lPeople">Aantal personen</label><input id="people" name="people" type="number" min="1" max="30" value="2" required></div>
       <div class="f"><label for="pickup" data-i18n="lPickup">Ophalen in Paramaribo</label><input id="pickup" name="pickup" data-i18n-ph="phPickup" placeholder="Hotel of adres"></div>
-      <div class="f full"><label for="msg" data-i18n="lMsg">Allergieën, dieetwensen of iets anders wat we moeten weten?</label><textarea id="msg" name="message" data-i18n-ph="phMsg" placeholder="Bijv. notenallergie, vegetarisch, kinderen, mobiliteit, vragen"></textarea></div>
+      <div class="f full"><label for="msg" data-i18n="lMsg">Allergieën, dieetwensen of andere bijzonderheden?</label><textarea id="msg" name="message" data-i18n-ph="phMsg" placeholder="Bijv. notenallergie, vegetarisch, kinderen, mobiliteit, vragen"></textarea></div>
       <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
       <div class="status" id="status" role="status" hidden></div>
       <button class="btn dark" type="submit" id="send" data-i18n="send">Houd mij op de hoogte</button>
@@ -208,6 +208,6 @@
   </div></div>
   <div class="legal">© 2026 Lantiwee, Suriname</div>
 </footer>
-<script src="/assets/site.js?v=21"></script>
+<script src="/assets/site.js?v=23"></script>
 </body>
 </html>
