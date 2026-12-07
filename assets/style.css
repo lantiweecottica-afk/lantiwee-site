@@ -364,3 +364,6 @@ ul.srclist{list-style:disc}
 @media (max-width:900px){.docside{display:none}}
 .srcsec .srclist{list-style:none;padding-left:0}
 .capph img{width:100%;aspect-ratio:3/4;object-fit:cover;object-position:top;display:block}
+.tlimg{margin:10px 0 4px;max-width:520px}
+.tlimg img{width:100%;display:block;border:1px solid var(--line)}
+.tlimg figcaption{font-size:.75rem;color:var(--muted);margin-top:6px;line-height:1.4}
