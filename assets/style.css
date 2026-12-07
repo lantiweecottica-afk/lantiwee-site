@@ -426,3 +426,4 @@ ul.srclist{list-style:disc}
 .gallery.g3 .gph:not(:first-child){aspect-ratio:4/3}
 @media (max-width:900px){.gph:has(.soon){display:none}.gallery.g3 .gph:first-child:has(.soon){display:grid;aspect-ratio:16/9}}
 .chapgrid.solo{grid-template-columns:minmax(0,760px)}
+.craft.noimg .ctx{flex:1}
