@@ -460,3 +460,8 @@ ul.srclist{list-style:disc}
 .docfig img{width:100%;display:block;border:1px solid var(--line)}
 .docfig figcaption{font-size:.78rem;color:var(--muted);margin-top:8px;line-height:1.5}
 .docfig figcaption a{color:var(--river)}
+.herocta{display:flex;gap:12px;flex-wrap:wrap;margin-top:10px}
+.visitstatus a{color:var(--deep);text-decoration:none}
+.visitstatus a:hover b{text-decoration:underline}
+#pilot{scroll-margin-top:80px}
+.pilot{padding-top:64px}
