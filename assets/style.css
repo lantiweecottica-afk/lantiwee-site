@@ -486,3 +486,6 @@ ul.srclist{list-style:disc}
 .lightbox .lbp{left:6px;top:50%;transform:translateY(-50%)}
 .lightbox .lbn{right:6px;top:50%;transform:translateY(-50%)}
 @media (max-width:700px){.pilotmosaic{grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-rows:120px;gap:8px}.pilotmosaic figcaption{font-size:.72rem;padding:20px 10px 8px}}
+.pilotmosaic .wide{grid-column:1/-1;grid-row:span 2}
+.pilotmosaic .wide img{object-position:center 65%}
+@media (min-width:701px){.pilotmosaic .wide{grid-row:span 3}}
