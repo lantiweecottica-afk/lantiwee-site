@@ -541,3 +541,5 @@ ul.srclist{list-style:disc}
 .welcome .wclose{margin-top:40px}
 .welcome .wclose .mapcard{margin:0}
 @media (max-width:900px){.welcome{padding:56px 0}.welcome .wgrid{grid-template-columns:minmax(0,1fr);gap:32px}}
+.inclnote{margin:-4px 0 10px;font-weight:600;color:var(--forest)}
+#praktisch .incl{margin-top:28px}
