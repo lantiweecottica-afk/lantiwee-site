@@ -456,3 +456,7 @@ ul.srclist{list-style:disc}
 .review figcaption{font-size:.78rem;color:var(--muted);border-top:1px solid var(--line);padding-top:10px}
 .pvnote{text-align:center;font-size:.78rem;color:var(--muted);margin-top:4px}
 @media (max-width:600px){.pilot{padding:56px 0}.pilotphotos figure.wide{grid-column:auto}.pilotstats div{min-width:0;flex:1 1 140px;padding:14px}}
+.docfig{margin:18px 0 6px}
+.docfig img{width:100%;display:block;border:1px solid var(--line)}
+.docfig figcaption{font-size:.78rem;color:var(--muted);margin-top:8px;line-height:1.5}
+.docfig figcaption a{color:var(--river)}
