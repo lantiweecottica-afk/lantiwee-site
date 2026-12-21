@@ -504,3 +504,4 @@ ul.srclist{list-style:disc}
 @media (max-width:600px){.daytl li{grid-template-columns:40px 1fr;gap:12px;align-items:start}.tlthumb{display:none}.daytl ol::before{left:19px}}
 @media (min-width:701px){.pilotmosaic .wide{grid-column:span 3;grid-row:span 2}}
 @media (max-width:700px){.pilotmosaic .wide{grid-column:span 1;grid-row:span 2}}
+.daytl li{grid-template-columns:40px 1fr}
