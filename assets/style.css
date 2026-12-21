@@ -465,3 +465,5 @@ ul.srclist{list-style:disc}
 .visitstatus a:hover b{text-decoration:underline}
 #pilot{scroll-margin-top:80px}
 .pilot{padding-top:64px}
+.pilotphotos figure.full{grid-column:1/-1;aspect-ratio:auto}
+.pilotphotos figure.full img{height:auto;max-height:760px;object-fit:cover;object-position:center 65%}
