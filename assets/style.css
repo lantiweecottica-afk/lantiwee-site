@@ -527,3 +527,17 @@ ul.srclist{list-style:disc}
 .intro2-facts dt{font:700 .68rem var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
 .intro2-facts dd{margin:4px 0 0;font:500 1.35rem var(--head);color:var(--forest)}
 @media (max-width:860px){.intro2{padding:56px 0}.intro2 .wrap{grid-template-columns:minmax(0,1fr);gap:36px}.intro2-img img{aspect-ratio:4/3}.intro2-img::after{left:-8px;bottom:-8px}}
+/* welkom + ligging */
+.welcome{padding:88px 0 72px}
+.welcome .wgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:56px;align-items:center}
+.welcome .wtxt{display:flex;flex-direction:column;gap:12px}
+.welcome .wtxt h2{margin:0;color:#fff}
+.welcome .wtxt p{color:#d9e6dd;font-size:1.05rem;line-height:1.75;margin:2px 0 0}
+.welcome .wfacts{display:grid;grid-template-columns:1fr 1fr;margin:18px 0 0}
+.welcome .wfacts div{padding:14px 16px 14px 0;border-top:1px solid rgba(255,255,255,.15)}
+.welcome .wfacts dt{font:700 .68rem var(--label);letter-spacing:.12em;text-transform:uppercase;color:#9db3a6}
+.welcome .wfacts dd{margin:4px 0 0;font:500 1.3rem var(--head);color:var(--sun)}
+.welcome .wgrid .mapcard{margin:0}
+.welcome .wclose{margin-top:40px}
+.welcome .wclose .mapcard{margin:0}
+@media (max-width:900px){.welcome{padding:56px 0}.welcome .wgrid{grid-template-columns:minmax(0,1fr);gap:32px}}
